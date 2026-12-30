@@ -1,0 +1,30 @@
+
+mainMenuButton.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+normal
+  rotate: false
+  xy: 1, 1
+  size: 277, 284
+  split: 0, 0, 0, 0
+  orig: 277, 284
+  offset: 0, 0
+  index: -1
+overState
+  rotate: false
+  xy: 1, 287
+  size: 282, 282
+  split: 0, 0, 0, 0
+  orig: 282, 282
+  offset: 0, 0
+  index: -1
+pressed
+  rotate: false
+  xy: 1, 571
+  size: 283, 282
+  split: 0, 0, 0, 0
+  orig: 283, 282
+  offset: 0, 0
+  index: -1
